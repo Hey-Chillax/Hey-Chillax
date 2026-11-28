@@ -62,7 +62,9 @@ def icon(kind, cx, cy, c):
     raise ValueError(kind)
 
 
-ITEMS = [('slate', 'Multimodal LLMs'), ('relay', 'Post-training · SFT → RL → OPD'), ('robot', 'Agentic RL'), ('bolt', 'Efficient inference')]
+# 2026-11-28: the first direction is "Unified multimodal models" (understanding + generation), as on the resume and homepage
+ITEMS = [('slate', 'Unified multimodal models'), ('relay', 'Post-training · SFT → RL → OPD'), ('robot', 'Agentic RL'), ('bolt', 'Efficient inference')]
+ALT = 'Yi Zhang, M.S. student at Nanjing University. Unified multimodal models, post-training, agentic RL, efficient inference.'
 SANS = "'YZ Sans', 'Source Sans 3', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"
 SERIF = "'YZ Serif', 'Source Serif 4', Georgia, serif"
 
@@ -88,7 +90,7 @@ def banner_narrow(font_dir):
         parts.append(icon(kind, 47, y, L))
         parts.append(f'<text class="ink" x="72" y="{y + 6.5}" font-family="{SANS}" font-weight="600" font-size="19">{label}</text>')
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}" role="img" '
-            f'aria-label="Yi Zhang, M.S. student at Nanjing University. Multimodal LLMs, post-training, agentic RL, efficient inference.">'
+            f'aria-label="{ALT}">'
             f'<style>{css}</style>' + ''.join(parts) + '</svg>\n')
 
 
@@ -169,7 +171,7 @@ def banner(theme, font_dir):
         parts.append(f'<text x="562" y="{y + 6}" font-family="{sans}" font-weight="600" font-size="17" fill="{c["ink"]}">{label}</text>')
     style = f'<style>{faces(font_dir)}</style>'
     return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" '
-            f'aria-label="Yi Zhang, M.S. student at Nanjing University. Multimodal LLMs, post-training, agentic RL, efficient inference.">'
+            f'aria-label="{ALT}">'
             + style + ''.join(parts) + '</svg>\n')
 
 

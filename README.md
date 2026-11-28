@@ -1,7 +1,7 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/banner-narrow.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Yi Zhang. M.S. student at Nanjing University, Class of 2028. Multimodal LLMs, post-training (SFT → RL → OPD), agentic RL, efficient inference." src="assets/banner-light.svg" width="100%">
+  <img alt="Yi Zhang. M.S. student at Nanjing University, Class of 2028. Unified multimodal models, post-training (SFT → RL → OPD), agentic RL, efficient inference." src="assets/banner-light.svg" width="100%">
 </picture>
 
 <picture>
@@ -24,10 +24,10 @@ ALFWorld **98.6% / 94.0%** (seen / unseen) after SFT and 100 RL steps; **82.9% v
 
 ### 🛠️ Toolbox
 
-**Models & architectures** · Qwen3-VL, Qwen3.5 (Gated DeltaNet), Qwen3.8-Flash-Next (QSA, gated residual), DeepSeek-V3.2 (MLA, DSA), DeepSeek-V4 (mHC, CSA / HCA), Mamba-3; MoE, DiT, TTT, Loop Transformer<br>
-**Multimodal** · MLLM architecture changes, ViT (SigLIP, DINO, SAM), MRoPE; modality alignment and multi-stage training, data mixing and cleaning<br>
-**Agent** · Agentic RL (credit assignment); ReAct, context engineering, agent memory, agent harness; MCP, Skills<br>
-**Post-training** · Data synthesis, data filtering, SFT, LoRA; PPO, DPO, GRPO, DAPO, GSPO, OPD; reward design<br>
+**Models & architectures** · Qwen3-VL, Qwen3.5 (Gated DeltaNet), Qwen3.8-Flash-Next (QSA, gated residual), DeepSeek-V3.2 (MLA, DSA), DeepSeek-V4 (mHC, CSA / HCA), Mamba-3, BAGEL (MoT); MoE, DiT, TTT, Loop Transformer<br>
+**Unified multimodal** · MLLM architecture changes, ViT (SigLIP, DINO, SAM), MRoPE; visual tokenizer (VQ / VAE), AR + diffusion; modality alignment, data mixing<br>
+**Agent** · Agentic RL (credit assignment); ReAct, context engineering, agent memory; MCP, Skills<br>
+**Post-training** · Data synthesis, data cleaning, SFT, LoRA; PPO, DPO, GRPO, DAPO, GSPO, OPD; reward design<br>
 **Training systems** · Multi-GPU distributed training, FSDP2, veRL, mixed precision; experienced with Slurm clusters, 16,000+ H100 GPU-hours in total<br>
 **Inference** · vLLM, FlashAttention, speculative decoding (MTP, DFlash), KV cache (pruning, low-rank, PagedAttention)
 
